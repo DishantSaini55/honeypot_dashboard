@@ -92,7 +92,7 @@ const menuSections = [
         title: 'GitHub Repository',
         description: 'Open source foundation and community',
         icon: Settings,
-        href: '#github'
+        href: 'https://github.com/DishantSaini55/honeypot_dashboard'
       },
       {
         title: 'Design System',
