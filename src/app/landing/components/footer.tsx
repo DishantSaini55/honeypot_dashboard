@@ -116,7 +116,7 @@ export function LandingFooter() {
               </a>
             </div>
             <p className="text-muted-foreground mb-6 max-lg:text-center max-lg:flex max-lg:justify-center">
-              RoyalStore by Tomato - Modern admin dashboard for food delivery and restaurant management. Comprehensive tools for operations, analytics, and growth.
+              RoyalStore - Modern admin dashboard for food delivery and restaurant management. Comprehensive tools for operations, analytics, and growth.
             </p>
             <div className="flex space-x-4 max-lg:justify-center">
               {socialLinks.map((social) => (

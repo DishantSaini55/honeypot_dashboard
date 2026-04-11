@@ -35,7 +35,7 @@ import {
 const data = {
   user: {
     name: "RoyalStore",
-    email: "admin@tomato-royalstore.com",
+    email: "admin@royalstore.com",
     avatar: "",
   },
   navGroups: [
@@ -222,7 +222,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
                 </div>
                 <div className="grid flex-1 text-left text-sm leading-tight">
                   <span className="truncate font-medium">RoyalStore</span>
-                  <span className="truncate text-xs">by Tomato</span>
+                  <span className="truncate text-xs">RoyalStore Admin</span>
                 </div>
               </Link>
             </SidebarMenuButton>

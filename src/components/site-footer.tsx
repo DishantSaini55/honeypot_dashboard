@@ -11,7 +11,7 @@ export function SiteFooter() {
             <Heart className="h-4 w-4 fill-red-500 text-red-500" />
             <span>by</span>
             <span className="font-medium text-foreground">
-              Tomato RoyalStore Team
+              RoyalStore Team
             </span>
           </div>
           <p className="text-xs text-muted-foreground">

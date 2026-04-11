@@ -1,7 +1,7 @@
 {
   "name": "royalstore-dashboard",
-  "description": "RoyalStore - Modern Admin Dashboard by Tomato",
-  "author": "Tomato",
+  "description": "RoyalStore - Modern Admin Dashboard",
+  "author": "RoyalStore",
   "private": true,
   "version": "1.0.0",
   "type": "module",

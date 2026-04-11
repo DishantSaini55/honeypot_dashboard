@@ -35,7 +35,7 @@ export function SidebarNotification() {
             </div>
           </h3>
           <p className="text-sm text-muted-foreground dark:text-neutral-400 leading-relaxed">
-            Powerful admin dashboard for managing your food delivery business. Built for Tomato partners.
+            Powerful admin dashboard for managing your food delivery business.
           </p>
         </div>
       </CardContent>

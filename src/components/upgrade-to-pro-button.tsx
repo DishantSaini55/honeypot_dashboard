@@ -8,7 +8,7 @@ import { Rocket, Blocks, LayoutDashboard, ArrowRight } from "lucide-react"
 import { assetUrl } from "@/lib/utils"
 
 
-const SHADCN_BLOCKS_URL = "https://tomato.com"
+const SHADCN_BLOCKS_URL = "https://royalstore.com"
 
 export function UpgradeToProButton() {
 
@@ -22,7 +22,7 @@ export function UpgradeToProButton() {
             className="px-6 py-3 bg-gradient-to-br shadow-lg from-orange-600 cursor-pointer to-orange-400 text-white font-bold"
             style={{ minWidth: 180 }} onClick={() => window.open(SHADCN_BLOCKS_URL, "_blank")}
           >
-            Visit Tomato
+            Learn More
             <Rocket size={30} className="ml-1" />
           </Button>
         </HoverCardTrigger>

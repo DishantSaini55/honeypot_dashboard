@@ -1,4 +1,4 @@
-# RoyalStore - Admin Dashboard by Tomato
+# RoyalStore - Admin Dashboard
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -16,9 +16,9 @@
 
 </div>
 
-Introducing **RoyalStore** by Tomato - a sleek, modern, and production-ready admin dashboard built with the latest web technologies. Built with React + TypeScript + Vite and Next.js + TypeScript, powered by shadcn/ui v3 and Tailwind CSS v4, this dashboard offers a clean, responsive, and highly customizable UI for managing restaurant operations, orders, deliveries, analytics, and team management.
+Introducing **RoyalStore** - a sleek, modern, and production-ready admin dashboard built with the latest web technologies. Built with React + TypeScript + Vite and Next.js + TypeScript, powered by shadcn/ui v3 and Tailwind CSS v4, this dashboard offers a clean, responsive, and highly customizable UI for managing restaurant operations, orders, deliveries, analytics, and team management.
 
-🚀 **Made for Tomato Partners** - Streamline your restaurant operations with RoyalStore's comprehensive admin dashboard.
+🚀 **Streamline Your Operations** - Manage your restaurant operations with RoyalStore's comprehensive admin dashboard.
 
 
 ---
@@ -27,8 +27,8 @@ Introducing **RoyalStore** by Tomato - a sleek, modern, and production-ready adm
 
 Experience the template in action:
 
-- **[🖥️ Dashboard Demo](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/dashboard)** - Complete admin dashboard with apps
-- **[🌐 Landing Page Demo](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/landing)** - Beautiful marketing landing page
+- **🖥️ Dashboard** - Complete admin dashboard with apps
+- **🌐 Landing Page** - Beautiful marketing landing page
 
 > **Note**: This template includes both a complete dashboard (with mail, tasks, chat, calendar apps) and a marketing landing page in both Vite and Next.js versions.
 
@@ -186,12 +186,12 @@ pnpm dev
 
 ### 3. Start Building
 
-- **Dashboard:** Navigate to [/dashboard](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/dashboard) or [/dashboard-2](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/dashboard-2)
-- **Landing Page:** Visit [/landing](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/landing) for the business template
+- **Dashboard:** Navigate to `/dashboard` or `/dashboard-2`
+- **Landing Page:** Visit `/landing` for the business template
 - **Theme Customizer:** Use the built-in customizer to preview themes live
-- **Apps:** Explore [Mail](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/mail), [Tasks](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/tasks), [Chat](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/chat), [Calendar](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/calendar), [Users](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/users)
-- **Authentication:** Check out [Signin](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/auth/sign-in), [Signup](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/auth/sign-up), [Forgot Password](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/auth/forgot-password)
-- **Settings:** Visit [Account](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/settings/account), [Appearance](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/settings/appearance), [Billing](https://shadcnstore.com/templates/dashboard/shadcn-dashboard-landing-template/settings/billing)
+- **Apps:** Explore Mail, Tasks, Chat, Calendar, Users
+- **Authentication:** Check out Sign in, Sign up, and Forgot Password pages
+- **Settings:** Visit Account, Appearance, Billing settings pages
 
 ---
 
@@ -433,13 +433,15 @@ If you want to remove the theme customizer from your project:
 
 ---
 
-## 🚀 Take It Further with ShadcnStore
+## 🚀 Get Started with RoyalStore
 
-This free template is just the beginning! **ShadcnStore** offers a complete ecosystem of free & premium UI components, dashboards and templates to accelerate your development:
+This is your complete admin dashboard! **RoyalStore** provides a comprehensive solution for managing your restaurant operations:
 
 ### **🎁 Available Now**
 
-- **[Premium Blocks](https://shadcnstore.com/blocks)** - 150+ production-ready UI blocks
+- **Complete Dashboard Interface** - All-in-one admin panel
+- **Multiple Views & Apps** - Mail, Tasks, Chat, Calendar, Users
+- **Fully Customizable** - Built with shadcn/ui and Tailwind CSS
   - **Application Blocks** - Advanced dashboard components
   - **Marketing Blocks** - Landing page sections
   - **E-commerce Blocks** - Online store components
@@ -458,7 +460,7 @@ This free template is just the beginning! **ShadcnStore** offers a complete ecos
 - **E-commerce** - Online store interfaces
 - **Internal Tools** - Admin panels and dashboards
 
-> **🎯 [Explore ShadcnStore](https://shadcnstore.com)** - Premium blocks, dashboards and templates for modern web applications.
+> **🎯 RoyalStore** - Your complete admin dashboard for modern business management.
 
 ---
 
@@ -504,7 +506,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - ✅ Include in private projects
 - ✅ Sell products built with this template
 
-**Attribution to [ShadcnStore](https://shadcnstore.com) is appreciated but not required.**
+**This template is completely free and open to use for your projects.**
 
 ---
 
@@ -532,7 +534,7 @@ This template is built on the shoulders of amazing open-source projects:
 
 ### **Stay Connected**
 
-- 🌐 **Website** - [ShadcnStore.com](https://shadcnstore.com)
+- 🌐 **Dashboard** - Fully functional admin interface
 - 🐦 **Twitter** - [@shadcnstore](https://twitter.com/shadcnstore)
 - 💬 **Discord** - [Join our server](https://discord.com/invite/XEQhPc9a6p)
 - 📧 **Email** - [hello@shadcnstore.com](mailto:hello@shadcnstore.com)
