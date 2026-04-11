@@ -29,7 +29,7 @@ const defaultPlans: PricingPlan[] = [
     id: 'basic',
     name: 'Basic',
     description: 'Perfect for small online stores',
-    price: '$19',
+    price: '₹999',
     frequency: '/month',
     features: ['Up to 10 products', 'Basic inventory tracking', 'Email support', 'Mobile-responsive themes'],
   },
@@ -37,7 +37,7 @@ const defaultPlans: PricingPlan[] = [
     id: 'professional',
     name: 'Professional',
     description: 'Ideal for growing businesses',
-    price: '$79',
+    price: '₹3,999',
     frequency: '/month',
     features: [
       'Up to 100 products',
@@ -53,7 +53,7 @@ const defaultPlans: PricingPlan[] = [
     id: 'enterprise',
     name: 'Enterprise',
     description: 'For high-volume stores',
-    price: '$199',
+    price: '₹9,999',
     frequency: '/month',
     features: [
       'Unlimited products',

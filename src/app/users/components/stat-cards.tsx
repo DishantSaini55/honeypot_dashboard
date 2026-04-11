@@ -7,8 +7,8 @@ import { cn } from '@/lib/utils'
 const performanceMetrics = [
   {
     title: 'Total Users',
-    current: '$2.4M',
-    previous: '$1.8M',
+    current: '₹20L',
+    previous: '₹15L',
     growth: 33.3,
     icon: Users,
   },

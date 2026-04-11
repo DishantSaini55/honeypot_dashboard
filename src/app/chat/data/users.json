@@ -1,8 +1,8 @@
 [
   {
     "id": "1",
-    "name": "Sarah Mitchell",
-    "email": "sarah.mitchell@example.com",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
     "avatar": "https://notion-avatars.netlify.app/api/avatar/?preset=female-",
     "status": "online",
     "lastSeen": "2024-01-15T10:30:00Z",
@@ -11,8 +11,8 @@
   },
   {
     "id": "2",
-    "name": "Alex Thompson",
-    "email": "alex.thompson@example.com",
+    "name": "Arjun Kumar",
+    "email": "arjun.kumar@example.com",
     "avatar": "https://notion-avatars.netlify.app/api/avatar/?preset=male-1",
     "status": "away",
     "lastSeen": "2024-01-15T09:45:00Z",
@@ -21,8 +21,8 @@
   },
   {
     "id": "3",
-    "name": "Emily Rodriguez",
-    "email": "emily.rodriguez@example.com",
+    "name": "Neha Singh",
+    "email": "neha.singh@example.com",
     "avatar": "https://notion-avatars.netlify.app/api/avatar/?preset=female-2",
     "status": "online",
     "lastSeen": "2024-01-15T10:25:00Z",
@@ -31,8 +31,8 @@
   },
   {
     "id": "4",
-    "name": "David Kim",
-    "email": "david.kim@example.com",
+    "name": "Ravi Patel",
+    "email": "ravi.patel@example.com",
     "avatar": "https://notion-avatars.netlify.app/api/avatar/?preset=male-5",
     "status": "offline",
     "lastSeen": "2024-01-14T18:30:00Z",
@@ -41,8 +41,8 @@
   },
   {
     "id": "5",
-    "name": "Lisa Chen",
-    "email": "lisa.chen@example.com",
+    "name": "Kavya Nair",
+    "email": "kavya.nair@example.com",
     "avatar": "https://notion-avatars.netlify.app/api/avatar/?preset=female-4",
     "status": "online",
     "lastSeen": "2024-01-15T10:20:00Z",

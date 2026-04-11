@@ -3,21 +3,21 @@
     "id": 1,
     "month": "December 2024",
     "plan": "Professional Plan",
-    "amount": "$79.00",
+    "amount": "₹3,999",
     "status": "Paid"
   },
   {
     "id": 2,
     "month": "November 2024",
     "plan": "Professional Plan",
-    "amount": "$79.00",
+    "amount": "₹3,999",
     "status": "Paid"
   },
   {
     "id": 3,
     "month": "October 2024",
     "plan": "Professional Plan",
-    "amount": "$79.00",
+    "amount": "₹3,999",
     "status": "Paid"
   }
 ]

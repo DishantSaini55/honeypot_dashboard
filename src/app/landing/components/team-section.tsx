@@ -11,11 +11,11 @@ import { Github, Linkedin, Globe } from 'lucide-react'
 const team = [
   {
     id: 1,
-    name: 'Alexandra Chen',
+    name: 'Priya Sharma',
     role: 'Founder & CEO',
     description: 'Former co-founder of TechFlow. Early staff at Microsoft and Google.',
     image: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?q=60&w=150&auto=format&fit=crop',
-    fallback: 'AC',
+    fallback: 'PS',
     social: {
       linkedin: '#',
       github: '#',
@@ -24,11 +24,11 @@ const team = [
   },
   {
     id: 2,
-    name: 'Marcus Rodriguez',
+    name: 'Arjun Kumar',
     role: 'Engineering Manager',
     description: 'Lead engineering teams at Stripe, Discord, and Meta Labs.',
     image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=60&w=150&auto=format&fit=crop',
-    fallback: 'MR',
+    fallback: 'AK',
     social: {
       linkedin: '#',
       github: '#',
@@ -37,11 +37,11 @@ const team = [
   },
   {
     id: 3,
-    name: 'Sophie Laurent',
+    name: 'Neha Singh',
     role: 'Product Manager',
     description: 'Former PM for Linear, Lambda School, and On Deck.',
     image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=60&w=150&auto=format&fit=crop',
-    fallback: 'SL',
+    fallback: 'NS',
     social: {
       linkedin: '#',
       github: '#',
@@ -50,11 +50,11 @@ const team = [
   },
   {
     id: 4,
-    name: 'David Kim',
+    name: 'Ravi Patel',
     role: 'Frontend Developer',
     description: 'Former frontend dev for Linear, Coinbase, and PostScript.',
     image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=60&w=150&auto=format&fit=crop',
-    fallback: 'DK',
+    fallback: 'RP',
     social: {
       linkedin: '#',
       github: '#',
@@ -63,11 +63,11 @@ const team = [
   },
   {
     id: 5,
-    name: 'Emma Thompson',
+    name: 'Anjali Desai',
     role: 'Backend Developer',
     description: 'Lead backend dev at Clearbit. Former Clearbit and Loom.',
     image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=60&w=150&auto=format&fit=crop',
-    fallback: 'ET',
+    fallback: 'AD',
     social: {
       linkedin: '#',
       github: '#',
@@ -76,11 +76,11 @@ const team = [
   },
   {
     id: 6,
-    name: 'Ryan Mitchell',
+    name: 'Vikram Gupta',
     role: 'Product Designer',
     description: 'Founding design team at Figma. Former Pleo, Stripe, and Tile.',
     image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=60&w=150&auto=format&fit=crop',
-    fallback: 'RM',
+    fallback: 'VG',
     social: {
       linkedin: '#',
       github: '#',
@@ -89,11 +89,11 @@ const team = [
   },
   {
     id: 7,
-    name: 'James Anderson',
+    name: 'Aditya Mishra',
     role: 'UX Researcher',
     description: 'Lead user research for Slack. Contractor for Netflix and Udacity.',
     image: 'https://images.unsplash.com/photo-1566492031773-4f4e44671d66?q=60&w=150&auto=format&fit=crop',
-    fallback: 'JA',
+    fallback: 'AM',
     social: {
       linkedin: '#',
       github: '#',
@@ -102,11 +102,11 @@ const team = [
   },
   {
     id: 8,
-    name: 'Isabella Garcia',
+    name: 'Kavya Nair',
     role: 'Customer Success',
     description: 'Lead CX at Wealthsimple. Former PagerDuty and Squreen.',
     image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?q=60&w=150&auto=format&fit=crop',
-    fallback: 'IG',
+    fallback: 'KN',
     social: {
       linkedin: '#',
       github: '#',
